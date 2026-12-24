@@ -19,6 +19,8 @@ Değerler Colab'da ölçüldü.
 
 \* Telefonla alınan 16 etiketli kayıt. Örnek sayısı az olduğu için ön değerlendirme niteliğindedir.
 
+Ayrıntılar için [teknik rapora](docs/HearForMe_Teknik_Rapor.pdf) bakın.
+
 ## Bildirim öncelikleri
 
 | Seviye | Örnek sesler |
@@ -49,6 +51,7 @@ Ardından http://127.0.0.1:7860 adresini açın.
 
 | Yol | İçerik |
 |---|---|
+| `docs/HearForMe_Teknik_Rapor.pdf` | Teknik rapor: yöntem, sonuçlar ve sınırlılıklar |
 | `notebooks/HearForMe.ipynb` | Tüm çalışma: veri hazırlama, CNN, AST, BEATs, karşılaştırma, demo |
 | `HearForMe_local.ipynb` | CNN bölümünün Mac'te çalışan sürümü |
 | `HearForMe/app/` | Gradio demosu |
