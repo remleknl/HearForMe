@@ -2,6 +2,8 @@
 
 İşitme engelli bireyler için çevresel ses asistanı. Siren, korna, cam kırılması, bebek ağlaması ve alarm gibi sesleri derin öğrenme ile tanır, önem derecesine göre görsel bildirime dönüştürür.
 
+![HearForMe demosu: siren sesi kritik bildirim olarak gösteriliyor](docs/gorseller/demo_kritik.png)
+
 **Geliştirenler:** Remle Kanal ([@remleknl](https://github.com/remleknl)) ve Ceren Sinmeç
 
 ## Sonuçlar
@@ -30,6 +32,12 @@ Ayrıntılar için [teknik rapora](docs/Rapor.pdf) bakın.
 | P3 Bilgi | Diğer 35 ses |
 
 Güven skoru düşük kritik sesler gizlenmez, "olası kritik ses" olarak gösterilir.
+
+| Dikkat bildirimi | Güveni düşük kritik ses |
+|---|---|
+| ![Köpek havlaması için dikkat bildirimi](docs/gorseller/demo_dikkat.png) | ![Siren için olası kritik ses uyarısı](docs/gorseller/demo_olasi.png) |
+
+Ekran görüntüleri BEATs modeliyle, ESC-50 test kayıtları kullanılarak alındı.
 
 ## Demoyu çalıştırma
 

@@ -626,6 +626,30 @@ footer {
 }
 
 
+/* GRADIO 6 UYUMU: varsayılan stiller simge ve sekme renklerini eziyor */
+
+.hf-notification-icon svg, .hf-notification-icon svg * { color: #FFFFFF !important; }
+
+.hf-logo svg, .hf-logo svg * { color: #078478 !important; }
+
+.hf-section-heading svg, .hf-section-heading svg *,
+.hf-empty-icon svg, .hf-empty-icon svg *,
+.hf-predictions-heading svg, .hf-predictions-heading svg *,
+.hf-tech-icon svg, .hf-tech-icon svg * { color: #075E58 !important; }
+
+#input-tabs button[role="tab"] { color: #075E58 !important; }
+
+#input-tabs button[role="tab"][aria-selected="true"] {
+    background: #075E58 !important;
+    color: #FFFFFF !important;
+    border-radius: 7px 7px 0 0 !important;
+}
+
+#input-tabs button[role="tab"][aria-selected="true"]::after {
+    background: #075E58 !important;
+}
+
+
 /* KISA MASAÜSTÜ EKRANLARI */
 
 @media (min-width: 900px) and (max-height: 800px) {
