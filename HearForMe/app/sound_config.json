@@ -1,0 +1,452 @@
+{
+  "dog": {
+    "class_id": 0,
+    "label_tr": "Köpek havlaması",
+    "priority": "P2",
+    "priority_name": "Dikkat",
+    "color": "#D97706",
+    "icon": "🔔",
+    "message": "Çevrenizde köpek havlaması algılandı."
+  },
+  "rooster": {
+    "class_id": 1,
+    "label_tr": "Horoz ötmesi",
+    "priority": "P3",
+    "priority_name": "Bilgi",
+    "color": "#2563EB",
+    "icon": "ℹ️",
+    "message": "Algılanan ses: Horoz ötmesi."
+  },
+  "pig": {
+    "class_id": 2,
+    "label_tr": "Domuz sesi",
+    "priority": "P3",
+    "priority_name": "Bilgi",
+    "color": "#2563EB",
+    "icon": "ℹ️",
+    "message": "Algılanan ses: Domuz sesi."
+  },
+  "cow": {
+    "class_id": 3,
+    "label_tr": "İnek sesi",
+    "priority": "P3",
+    "priority_name": "Bilgi",
+    "color": "#2563EB",
+    "icon": "ℹ️",
+    "message": "Algılanan ses: İnek sesi."
+  },
+  "frog": {
+    "class_id": 4,
+    "label_tr": "Kurbağa sesi",
+    "priority": "P3",
+    "priority_name": "Bilgi",
+    "color": "#2563EB",
+    "icon": "ℹ️",
+    "message": "Algılanan ses: Kurbağa sesi."
+  },
+  "cat": {
+    "class_id": 5,
+    "label_tr": "Kedi sesi",
+    "priority": "P3",
+    "priority_name": "Bilgi",
+    "color": "#2563EB",
+    "icon": "ℹ️",
+    "message": "Algılanan ses: Kedi sesi."
+  },
+  "hen": {
+    "class_id": 6,
+    "label_tr": "Tavuk sesi",
+    "priority": "P3",
+    "priority_name": "Bilgi",
+    "color": "#2563EB",
+    "icon": "ℹ️",
+    "message": "Algılanan ses: Tavuk sesi."
+  },
+  "insects": {
+    "class_id": 7,
+    "label_tr": "Böcek sesi",
+    "priority": "P3",
+    "priority_name": "Bilgi",
+    "color": "#2563EB",
+    "icon": "ℹ️",
+    "message": "Algılanan ses: Böcek sesi."
+  },
+  "sheep": {
+    "class_id": 8,
+    "label_tr": "Koyun sesi",
+    "priority": "P3",
+    "priority_name": "Bilgi",
+    "color": "#2563EB",
+    "icon": "ℹ️",
+    "message": "Algılanan ses: Koyun sesi."
+  },
+  "crow": {
+    "class_id": 9,
+    "label_tr": "Karga sesi",
+    "priority": "P3",
+    "priority_name": "Bilgi",
+    "color": "#2563EB",
+    "icon": "ℹ️",
+    "message": "Algılanan ses: Karga sesi."
+  },
+  "rain": {
+    "class_id": 10,
+    "label_tr": "Yağmur",
+    "priority": "P3",
+    "priority_name": "Bilgi",
+    "color": "#2563EB",
+    "icon": "ℹ️",
+    "message": "Algılanan ses: Yağmur."
+  },
+  "sea_waves": {
+    "class_id": 11,
+    "label_tr": "Deniz dalgaları",
+    "priority": "P3",
+    "priority_name": "Bilgi",
+    "color": "#2563EB",
+    "icon": "ℹ️",
+    "message": "Algılanan ses: Deniz dalgaları."
+  },
+  "crackling_fire": {
+    "class_id": 12,
+    "label_tr": "Ateş çıtırtısı",
+    "priority": "P2",
+    "priority_name": "Dikkat",
+    "color": "#D97706",
+    "icon": "🔔",
+    "message": "Ateş çıtırtısına benzer bir ses algılandı."
+  },
+  "crickets": {
+    "class_id": 13,
+    "label_tr": "Cırcır böceği",
+    "priority": "P3",
+    "priority_name": "Bilgi",
+    "color": "#2563EB",
+    "icon": "ℹ️",
+    "message": "Algılanan ses: Cırcır böceği."
+  },
+  "chirping_birds": {
+    "class_id": 14,
+    "label_tr": "Kuş cıvıltısı",
+    "priority": "P3",
+    "priority_name": "Bilgi",
+    "color": "#2563EB",
+    "icon": "ℹ️",
+    "message": "Algılanan ses: Kuş cıvıltısı."
+  },
+  "water_drops": {
+    "class_id": 15,
+    "label_tr": "Su damlaması",
+    "priority": "P3",
+    "priority_name": "Bilgi",
+    "color": "#2563EB",
+    "icon": "ℹ️",
+    "message": "Algılanan ses: Su damlaması."
+  },
+  "wind": {
+    "class_id": 16,
+    "label_tr": "Rüzgâr",
+    "priority": "P3",
+    "priority_name": "Bilgi",
+    "color": "#2563EB",
+    "icon": "ℹ️",
+    "message": "Algılanan ses: Rüzgâr."
+  },
+  "pouring_water": {
+    "class_id": 17,
+    "label_tr": "Su dökülmesi",
+    "priority": "P3",
+    "priority_name": "Bilgi",
+    "color": "#2563EB",
+    "icon": "ℹ️",
+    "message": "Algılanan ses: Su dökülmesi."
+  },
+  "toilet_flush": {
+    "class_id": 18,
+    "label_tr": "Sifon sesi",
+    "priority": "P3",
+    "priority_name": "Bilgi",
+    "color": "#2563EB",
+    "icon": "ℹ️",
+    "message": "Algılanan ses: Sifon sesi."
+  },
+  "thunderstorm": {
+    "class_id": 19,
+    "label_tr": "Gök gürültüsü",
+    "priority": "P2",
+    "priority_name": "Dikkat",
+    "color": "#D97706",
+    "icon": "🔔",
+    "message": "Gök gürültüsü algılandı."
+  },
+  "crying_baby": {
+    "class_id": 20,
+    "label_tr": "Bebek ağlaması",
+    "priority": "P1",
+    "priority_name": "Kritik",
+    "color": "#DC2626",
+    "icon": "⚠️",
+    "message": "Bebek ağlamasına benzer bir ses algılandı."
+  },
+  "sneezing": {
+    "class_id": 21,
+    "label_tr": "Hapşırma",
+    "priority": "P3",
+    "priority_name": "Bilgi",
+    "color": "#2563EB",
+    "icon": "ℹ️",
+    "message": "Algılanan ses: Hapşırma."
+  },
+  "clapping": {
+    "class_id": 22,
+    "label_tr": "Alkış",
+    "priority": "P3",
+    "priority_name": "Bilgi",
+    "color": "#2563EB",
+    "icon": "ℹ️",
+    "message": "Algılanan ses: Alkış."
+  },
+  "breathing": {
+    "class_id": 23,
+    "label_tr": "Nefes alma",
+    "priority": "P3",
+    "priority_name": "Bilgi",
+    "color": "#2563EB",
+    "icon": "ℹ️",
+    "message": "Algılanan ses: Nefes alma."
+  },
+  "coughing": {
+    "class_id": 24,
+    "label_tr": "Öksürme",
+    "priority": "P3",
+    "priority_name": "Bilgi",
+    "color": "#2563EB",
+    "icon": "ℹ️",
+    "message": "Algılanan ses: Öksürme."
+  },
+  "footsteps": {
+    "class_id": 25,
+    "label_tr": "Ayak sesi",
+    "priority": "P2",
+    "priority_name": "Dikkat",
+    "color": "#D97706",
+    "icon": "🔔",
+    "message": "Ayak sesi algılandı."
+  },
+  "laughing": {
+    "class_id": 26,
+    "label_tr": "Gülme",
+    "priority": "P3",
+    "priority_name": "Bilgi",
+    "color": "#2563EB",
+    "icon": "ℹ️",
+    "message": "Algılanan ses: Gülme."
+  },
+  "brushing_teeth": {
+    "class_id": 27,
+    "label_tr": "Diş fırçalama",
+    "priority": "P3",
+    "priority_name": "Bilgi",
+    "color": "#2563EB",
+    "icon": "ℹ️",
+    "message": "Algılanan ses: Diş fırçalama."
+  },
+  "snoring": {
+    "class_id": 28,
+    "label_tr": "Horlama",
+    "priority": "P3",
+    "priority_name": "Bilgi",
+    "color": "#2563EB",
+    "icon": "ℹ️",
+    "message": "Algılanan ses: Horlama."
+  },
+  "drinking_sipping": {
+    "class_id": 29,
+    "label_tr": "İçecek içme",
+    "priority": "P3",
+    "priority_name": "Bilgi",
+    "color": "#2563EB",
+    "icon": "ℹ️",
+    "message": "Algılanan ses: İçecek içme."
+  },
+  "door_wood_knock": {
+    "class_id": 30,
+    "label_tr": "Kapı tıklaması",
+    "priority": "P2",
+    "priority_name": "Dikkat",
+    "color": "#D97706",
+    "icon": "🔔",
+    "message": "Kapı tıklamasına benzer bir ses algılandı."
+  },
+  "mouse_click": {
+    "class_id": 31,
+    "label_tr": "Fare tıklaması",
+    "priority": "P3",
+    "priority_name": "Bilgi",
+    "color": "#2563EB",
+    "icon": "ℹ️",
+    "message": "Algılanan ses: Fare tıklaması."
+  },
+  "keyboard_typing": {
+    "class_id": 32,
+    "label_tr": "Klavye sesi",
+    "priority": "P3",
+    "priority_name": "Bilgi",
+    "color": "#2563EB",
+    "icon": "ℹ️",
+    "message": "Algılanan ses: Klavye sesi."
+  },
+  "door_wood_creaks": {
+    "class_id": 33,
+    "label_tr": "Kapı gıcırtısı",
+    "priority": "P3",
+    "priority_name": "Bilgi",
+    "color": "#2563EB",
+    "icon": "ℹ️",
+    "message": "Algılanan ses: Kapı gıcırtısı."
+  },
+  "can_opening": {
+    "class_id": 34,
+    "label_tr": "Kutu açılması",
+    "priority": "P3",
+    "priority_name": "Bilgi",
+    "color": "#2563EB",
+    "icon": "ℹ️",
+    "message": "Algılanan ses: Kutu açılması."
+  },
+  "washing_machine": {
+    "class_id": 35,
+    "label_tr": "Çamaşır makinesi",
+    "priority": "P3",
+    "priority_name": "Bilgi",
+    "color": "#2563EB",
+    "icon": "ℹ️",
+    "message": "Algılanan ses: Çamaşır makinesi."
+  },
+  "vacuum_cleaner": {
+    "class_id": 36,
+    "label_tr": "Elektrikli süpürge",
+    "priority": "P3",
+    "priority_name": "Bilgi",
+    "color": "#2563EB",
+    "icon": "ℹ️",
+    "message": "Algılanan ses: Elektrikli süpürge."
+  },
+  "clock_alarm": {
+    "class_id": 37,
+    "label_tr": "Alarm",
+    "priority": "P1",
+    "priority_name": "Kritik",
+    "color": "#DC2626",
+    "icon": "⚠️",
+    "message": "Alarm sesi algılandı."
+  },
+  "clock_tick": {
+    "class_id": 38,
+    "label_tr": "Saat tıklaması",
+    "priority": "P3",
+    "priority_name": "Bilgi",
+    "color": "#2563EB",
+    "icon": "ℹ️",
+    "message": "Algılanan ses: Saat tıklaması."
+  },
+  "glass_breaking": {
+    "class_id": 39,
+    "label_tr": "Cam kırılması",
+    "priority": "P1",
+    "priority_name": "Kritik",
+    "color": "#DC2626",
+    "icon": "⚠️",
+    "message": "Cam kırılmasına benzer bir ses algılandı."
+  },
+  "helicopter": {
+    "class_id": 40,
+    "label_tr": "Helikopter",
+    "priority": "P3",
+    "priority_name": "Bilgi",
+    "color": "#2563EB",
+    "icon": "ℹ️",
+    "message": "Algılanan ses: Helikopter."
+  },
+  "chainsaw": {
+    "class_id": 41,
+    "label_tr": "Motorlu testere",
+    "priority": "P2",
+    "priority_name": "Dikkat",
+    "color": "#D97706",
+    "icon": "🔔",
+    "message": "Motorlu testere sesi algılandı."
+  },
+  "siren": {
+    "class_id": 42,
+    "label_tr": "Siren",
+    "priority": "P1",
+    "priority_name": "Kritik",
+    "color": "#DC2626",
+    "icon": "⚠️",
+    "message": "Çevrenizde siren sesi algılandı."
+  },
+  "car_horn": {
+    "class_id": 43,
+    "label_tr": "Korna",
+    "priority": "P1",
+    "priority_name": "Kritik",
+    "color": "#DC2626",
+    "icon": "⚠️",
+    "message": "Çevrenizde araç kornası algılandı."
+  },
+  "engine": {
+    "class_id": 44,
+    "label_tr": "Motor sesi",
+    "priority": "P2",
+    "priority_name": "Dikkat",
+    "color": "#D97706",
+    "icon": "🔔",
+    "message": "Motor sesi algılandı."
+  },
+  "train": {
+    "class_id": 45,
+    "label_tr": "Tren",
+    "priority": "P2",
+    "priority_name": "Dikkat",
+    "color": "#D97706",
+    "icon": "🔔",
+    "message": "Tren sesi algılandı."
+  },
+  "church_bells": {
+    "class_id": 46,
+    "label_tr": "Çan sesi",
+    "priority": "P3",
+    "priority_name": "Bilgi",
+    "color": "#2563EB",
+    "icon": "ℹ️",
+    "message": "Algılanan ses: Çan sesi."
+  },
+  "airplane": {
+    "class_id": 47,
+    "label_tr": "Uçak",
+    "priority": "P3",
+    "priority_name": "Bilgi",
+    "color": "#2563EB",
+    "icon": "ℹ️",
+    "message": "Algılanan ses: Uçak."
+  },
+  "fireworks": {
+    "class_id": 48,
+    "label_tr": "Havai fişek",
+    "priority": "P2",
+    "priority_name": "Dikkat",
+    "color": "#D97706",
+    "icon": "🔔",
+    "message": "Havai fişek sesi algılandı."
+  },
+  "hand_saw": {
+    "class_id": 49,
+    "label_tr": "El testeresi",
+    "priority": "P2",
+    "priority_name": "Dikkat",
+    "color": "#D97706",
+    "icon": "🔔",
+    "message": "Testere sesi algılandı."
+  }
+}

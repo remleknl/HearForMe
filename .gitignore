@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+*.log
+# Veri seti ve işlenmiş diziler (notebook ile yeniden üretilir)
+/ESC-50/
+*.npy
+# 100 MB sınırını aşan BEATs ağırlıkları
+beats_partial_finetuned.pt
+/HearForMe/checkpoints/
+# HearForMe/results/figures ile aynı görseller
+/results/
